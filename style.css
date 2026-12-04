@@ -1,10 +1,62 @@
+* {
+   box-sizing: border-box;
+}
+
+
+
+
+
 h1 {
-    color:blue;
+    color:rgb(107, 107, 255);
     font-size:35px;
-    margin:100px;
-    padding:200px;
+    margin:20px;
+    padding:20px;
     border-style:dashed;
-    border-width:10px;
+    border-width:5px;
     border-color:black;
+
+}
+
+
+.subheading  {
+             color:rgb(61, 222, 147);
+             border:2px dashed black;
+             padding:10px;
+             margin:10px;
+
+}
+
+.input-area  {
+            flex:2;
+
+}
+
+
+
+.flashcard-deck  {
+                 flex:1;
+}
+ 
+
+.smaller {
+         color:black;
+
+}
+
+
+main {
+     display: flex;
+     flex-direction: row;
+     justify-content:space-between;
+     align-items:flex-start;
+     gap:20px;
+
+}
+
+
+@media (max-width: 600px){
+    main {
+         flex-direction: column;
+    }
 
 }
